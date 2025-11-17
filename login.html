@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - 金纽带小额贷款平台</title>
+    <!-- 引入外部资源 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- 引入自定义样式 -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <!-- 登录面板 -->
+        <div class="login-panel">
+            <!-- 平台Logo和标题 -->
+            <div class="login-header">
+                <div class="logo">
+                    <i class="fas fa-handshake"></i>
+                    <span>金纽带</span>
+                </div>
+                <h2>欢迎登录</h2>
+                <p>金纽带小额贷款平台</p>
+            </div>
+            
+            <!-- 登录表单 -->
+            <form class="login-form" id="loginForm">
+                <!-- 手机号输入 -->
+                <div class="form-group">
+                    <label for="phone" class="form-label">
+                        <i class="fas fa-mobile-alt"></i>
+                        手机号
+                    </label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        class="form-input" 
+                        placeholder="请输入手机号" 
+                        required
+                        pattern="^\d{11}$"
+                        title="请输入11位数字的手机号"
+                    >
+                    <div class="form-error" id="phoneError"></div>
+                    <div class="form-hint">请输入11位数字的手机号，例如：15231090525</div>
+                </div>
+                
+                <!-- 密码输入 -->
+                <div class="form-group">
+                    <label for="password" class="form-label">
+                        <i class="fas fa-lock"></i>
+                        密码
+                    </label>
+                    <div class="password-input">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            class="form-input" 
+                            placeholder="请输入密码" 
+                            required
+                            minlength="6"
+                            maxlength="20"
+                            title="密码长度为6-20位"
+                        >
+                        <button type="button" class="password-toggle" id="passwordToggle">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="form-error" id="passwordError"></div>
+                </div>
+                
+                <!-- 记住密码和忘记密码 -->
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" name="remember">
+                        <span>记住密码</span>
+                    </label>
+                    <a href="#" class="forgot-password">忘记密码？</a>
+                </div>
+                
+                <!-- 登录按钮 -->
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-sign-in-alt"></i>
+                    登录
+                </button>
+            </form>
+            
+            <!-- 其他登录方式 -->
+            <div class="login-other">
+                <div class="divider">
+                    <span>其他登录方式</span>
+                </div>
+                <div class="social-login">
+                    <button class="social-btn wechat">
+                        <i class="fab fa-weixin"></i>
+                    </button>
+                    <button class="social-btn qq">
+                        <i class="fab fa-qq"></i>
+                    </button>
+                    <button class="social-btn enterprise">
+                        <i class="fas fa-building"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 登录背景信息 -->
+        <div class="login-background">
+            <div class="bg-content">
+                <h3>安全、高效、智能的风控管理</h3>
+                <p>基于人工智能和大数据技术，为您提供全方位的贷款风险控制解决方案</p>
+                <div class="bg-features">
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>多重安全保障</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <span>实时风险监控</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <span>智能数据分析</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 引入自定义脚本 -->
+    <script src="index.js"></script>
+</body>
+</html>
