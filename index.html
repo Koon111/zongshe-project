@@ -1,285 +1,74 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>金纽带小额贷款平台</title>
-    <!-- 引入外部资源 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- 引入自定义样式 -->
-    <link rel="stylesheet" href="index.css">
+    <title>Koon的个人主页</title>
+    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
-    <div class="container">
-        <!-- 导航栏 -->
-        <nav class="navbar">
-            <div class="navbar-left">
-                <div class="logo">
-                    <i class="fas fa-handshake"></i>
-                    <span>金纽带</span>
-                </div>
-                <div class="breadcrumb">
-                    <a href="#">首页</a> / <span>仪表盘</span>
-                </div>
-            </div>
-            <div class="navbar-right">
-                <div class="search-box">
-                    <i class="fas fa-search"></i>
-                    <input type="text" placeholder="搜索...">
-                </div>
-                <div class="notifications">
-                    <i class="fas fa-bell"></i>
-                    <span class="badge">3</span>
-                </div>
-                <div class="user-info">
-                    <img src="https://via.placeholder.com/32" alt="用户头像">
-                    <span>管理员</span>
-                    <i class="fas fa-chevron-down"></i>
-                </div>
-            </div>
-        </nav>
+    <div class="userbox">
+        <table>
+            <tr>
+                <td width="300px">
+                    <div class="userimgBox">
+                       <img src="./images/头像.jpg" alt=""> 
+                    </div>
+                </td>
+               <td width="100px"><a href="./index.html">主页</a></td>
+               <td width="100px"><a href="./myhometown.html">我的家乡</a></td>
+               <td width="100px"><a href="./dailyLife.html">我的日常</a></td>
+               <td width="100px"><a href="./myLog.html">我的日志</a></td>
+            </tr>
+        </table>
+        <hr size="2" color="#ccc">
+        <table>
+            <tr>
+                <td width="415">
+                    <p>
+                        我的个人简介<br/>
+                        姓名：牛少坤<br/>
+                        年级：大二<br/>
+                        性别：男<br/>
+                        生日：0620<br/>
+                        qq：2367893503<br/>
+                        家乡：河北邯郸<br/>
+                    </p>
+                </td>
+                <td>
+              <img width="385" height="250" src="./images/1.png" alt="">
+                </td>
+            </tr>
+            <tr>
+                 <td>
+              <img width="385" height="250" src="./images/2.png" alt="">
+                </td>
+                <td width="415">
+                    <p>
+                        兴趣爱好广泛<br/>
+                        除了必需的吃喝玩乐<br/>
+                        当然还有一些健康有内涵的部分了<br/>
+                        平时没事打打篮球，健健身<br/>
+                        还爱看点电影，打农打粥<br/>
+                    </p>
+                </td> 
+            </tr>
+             <tr>
+                <td width="415">
+                    <p>
+                        除了这些<br/>
+                        做饭也是略会一二<br/>
+                        做家务那更不用说了<br/>
+                        性格比较开朗，平易近人<br/>
+                        更多内容，请移步顶栏<br/>
+                    </p>
+                </td>
+                <td>
+              <img width="385" height="250" src="./images/3.png" alt="">
+                </td>
+            </tr>
+        </table>
 
-        <!-- 主内容区 -->
-        <div class="main-content">
-            <!-- 侧边栏 -->
-            <aside class="sidebar">
-                <ul class="menu">
-                    <li class="menu-item active">
-                        <a href="#">
-                            <i class="fas fa-tachometer-alt"></i>
-                            <span>我的贷款</span>
-                        </a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#">
-                            <i class="fas fa-user-check"></i>
-                            <span>申请贷款</span>
-                        </a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#">
-                            <i class="fas fa-credit-card"></i>
-                            <span>我的额度</span>
-                        </a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>还款计划</span>
-                        </a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#">
-                            <i class="fas fa-history"></i>
-                            <span>还款记录</span>
-                        </a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#">
-                            <i class="fas fa-user"></i>
-                            <span>个人信息</span>
-                        </a>
-                    </li>
-                    <li class="menu-item">
-                        <a href="#">
-                            <i class="fas fa-cog"></i>
-                            <span>设置</span>
-                        </a>
-                    </li>
-                </ul>
-            </aside>
-
-            <!-- 内容区域 -->
-            <div class="content">
-                <!-- 页面标题 -->
-                <div class="page-header">
-                    <h1>贷款仪表盘</h1>
-                    <div class="header-actions">
-                        <button class="btn btn-primary">
-                            <i class="fas fa-download"></i>
-                            导出报告
-                        </button>
-                        <button class="btn btn-secondary">
-                            <i class="fas fa-refresh"></i>
-                            刷新数据
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 关键指标卡片 -->
-                <div class="metrics-section">
-                    <div class="card">
-                        <div class="card-header">
-                            <h3>可用额度</h3>
-                            <i class="fas fa-wallet card-icon"></i>
-                        </div>
-                        <div class="card-body">
-                            <div class="metric-value">¥15,000</div>
-                            <div class="metric-change positive">
-                                <i class="fas fa-arrow-up"></i>
-                                <span>+5,000</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-header">
-                            <h3>待还金额</h3>
-                            <i class="fas fa-credit-card card-icon"></i>
-                        </div>
-                        <div class="card-body">
-                            <div class="metric-value">¥2,800</div>
-                            <div class="metric-change negative">
-                                <i class="fas fa-arrow-down"></i>
-                                <span>¥500</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-header">
-                            <h3>当前期数</h3>
-                            <i class="fas fa-list-ol card-icon"></i>
-                        </div>
-                        <div class="card-body">
-                            <div class="metric-value">3/12期</div>
-                            <div class="metric-change neutral">
-                                <i class="fas fa-clock"></i>
-                                <span>剩余9期</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-header">
-                            <h3>信用评分</h3>
-                            <i class="fas fa-star card-icon"></i>
-                        </div>
-                        <div class="card-body">
-                            <div class="metric-value">780</div>
-                            <div class="metric-change positive">
-                                <i class="fas fa-arrow-up"></i>
-                                <span>+20</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 图表区域 -->
-                <div class="charts-section">
-                    <!-- 还款记录趋势 -->
-                    <div class="card chart-card">
-                        <div class="card-header">
-                            <h3>还款记录趋势</h3>
-                            <select class="chart-filter">
-                                <option value="month">最近30天</option>
-                                <option value="quarter" selected>最近3个月</option>
-                                <option value="year">最近12个月</option>
-                            </select>
-                        </div>
-                        <div class="card-body">
-                            <canvas id="repaymentTrendChart" height="250"></canvas>
-                        </div>
-                    </div>
-
-                    <!-- 信用评分变化 -->
-                    <div class="card chart-card">
-                        <div class="card-header">
-                            <h3>信用评分变化</h3>
-                        </div>
-                        <div class="card-body">
-                            <canvas id="creditScoreChart" height="250"></canvas>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 贷款详情和还款提醒 -->
-                <div class="bottom-section">
-                    <!-- 我的贷款 -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3>我的贷款</h3>
-                            <a href="#" class="view-all">查看全部</a>
-                        </div>
-                        <div class="card-body">
-                            <ul class="loan-list">
-                                <li class="loan-item">
-                                    <div class="loan-info">
-                                        <h4>个人消费贷款</h4>
-                                        <p>贷款金额: ¥10,000 | 利率: 12%/年</p>
-                                    </div>
-                                    <div class="loan-status">
-                                        <span class="status active">还款中</span>
-                                        <span class="loan-time">2023-10-15 放款</span>
-                                    </div>
-                                </li>
-                                <li class="loan-item">
-                                    <div class="loan-info">
-                                        <h4>临时周转贷款</h4>
-                                        <p>贷款金额: ¥5,000 | 利率: 15%/年</p>
-                                    </div>
-                                    <div class="loan-status">
-                                        <span class="status completed">已还清</span>
-                                        <span class="loan-time">2023-08-20 结清</span>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- 还款提醒 -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3>还款提醒</h3>
-                            <a href="#" class="view-all">查看计划</a>
-                        </div>
-                        <div class="card-body">
-                            <ul class="reminder-list">
-                                <li class="reminder-item">
-                                    <div class="reminder-date">
-                                        <span class="day">25</span>
-                                        <span class="month">10月</span>
-                                    </div>
-                                    <div class="reminder-info">
-                                        <h4>本期应还</h4>
-                                        <p>金额: ¥950.00 | 期数: 第3期</p>
-                                    </div>
-                                    <div class="reminder-action">
-                                        <button class="btn btn-sm btn-primary">立即还款</button>
-                                    </div>
-                                </li>
-                                <li class="reminder-item">
-                                    <div class="reminder-date">
-                                        <span class="day">25</span>
-                                        <span class="month">11月</span>
-                                    </div>
-                                    <div class="reminder-info">
-                                        <h4>下期应还</h4>
-                                        <p>金额: ¥950.00 | 期数: 第4期</p>
-                                    </div>
-                                    <div class="reminder-action">
-                                        <button class="btn btn-sm btn-secondary">设置提醒</button>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 页脚 -->
-        <footer class="footer">
-            <div class="footer-content">
-                <p>&copy; 2023 金纽带小额贷款平台. 保留所有权利.</p>
-                <div class="footer-links">
-                    <a href="#">隐私政策</a>
-                    <a href="#">使用条款</a>
-                    <a href="#">联系我们</a>
-                </div>
-            </div>
-        </footer>
     </div>
-
-    <!-- 引入自定义脚本 -->
-    <script src="index.js"></script>
 </body>
 </html>
